@@ -18,7 +18,6 @@ pub struct NewUser {
 
 impl NewUser {
     /// Constructs new user details from name.
-    #[cfg(test)] // only needed in tests
     pub fn new(name: impl Into<String>) -> Self {
         Self { name: name.into() }
     }
